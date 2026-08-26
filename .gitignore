@@ -1,0 +1,7 @@
+# 运行产物
+task-state.json
+*.log
+
+# 依赖 / 系统
+node_modules/
+.DS_Store
